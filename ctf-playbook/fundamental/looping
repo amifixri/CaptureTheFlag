@@ -1,0 +1,166 @@
+1. Pengertian Looping
+Looping adalah proses menjalankan suatu perintah secara berulang kali selama kondisi tertentu terpenuhi atau selama jumlah perulangannya belum selesai.
+
+Looping digunakan agar kita tidak perlu menulis perintah yang sama berkali-kali.
+
+Python memiliki dua jenis perulangan utama:
+- for
+- while
+2. For Loop
+for digunakan untuk mengulang perintah berdasarkan urutan data atau jumlah perulangan tertentu.
+
+Contoh:
+for i in range(5):
+    print("Belajar Python")
+
+
+Perintah tersebut akan menampilkan tulisan Belajar Python sebanyak 5 kali.
+
+Variabel i digunakan untuk menyimpan nilai pada setiap putaran perulangan.
+
+Contoh:
+for i in range(5):
+    print(i)
+
+
+Output:
+0
+1
+2
+3
+4
+
+
+3. Range()
+range() digunakan untuk menentukan urutan angka dalam perulangan for.
+
+Ada tiga bentuk penggunaan range():
+
+A. range(akhir)
+for i in range(5):
+    print(i)
+
+
+Menghasilkan angka 0 sampai 4.
+
+B. range(awal, akhir)
+for i in range(2, 7):
+    print(i)
+
+
+Menghasilkan angka 2 sampai 6.
+
+C. range(awal, akhir, step)
+for i in range(1, 10, 2):
+    print(i)
+
+
+Menghasilkan:
+1
+3
+5
+7
+9
+
+
+Keterangan:
+- awal: angka awal perulangan.
+- akhir: batas akhir, tidak ikut dihitung.
+- step: jumlah penambahan setiap putaran.
+4. Menggunakan Variabel dalam Loop
+Variabel i dapat digunakan di dalam perulangan untuk menampilkan nilai atau mengolah data.
+
+Contoh:
+for i in range(1, 5):
+    print("Belajar ke-", i)
+
+
+Output:
+Belajar ke- 1
+Belajar ke- 2
+Belajar ke- 3
+Belajar ke- 4
+
+
+Nilai i berubah mengikuti urutan angka dari range().
+5. While Loop
+while digunakan untuk mengulang perintah selama suatu kondisi bernilai benar (True).
+
+Contoh:
+angka = 1
+
+while angka <= 5:
+    print(angka)
+    angka = angka + 1
+
+
+Output:
+1
+2
+3
+4
+5
+
+
+Keterangan:
+- angka = 1: menentukan nilai awal.
+- while angka <= 5: perulangan berjalan selama angka kurang dari atau sama dengan 5.
+- print(angka): menampilkan nilai angka.
+- angka = angka + 1: menambahkan nilai angka sebanyak 1.
+Penting: Variabel yang mengendalikan kondisi while harus diperbarui agar perulangan dapat berhenti ketika waktunya.
+6. Break
+break digunakan untuk menghentikan seluruh perulangan secara langsung ketika kondisi tertentu terpenuhi.
+
+Contoh:
+for i in range(1, 6):
+    if i == 3:
+        break
+
+    print(i)
+
+
+Output:
+1
+2
+
+
+Ketika i bernilai 3, Python menjalankan break sehingga perulangan langsung berhenti.
+7. Continue
+continue digunakan untuk melewati sisa perintah pada putaran saat ini dan melanjutkan ke putaran berikutnya.
+
+Contoh:
+for i in range(1, 6):
+    if i == 3:
+        continue
+
+    print(i)
+
+
+Output:
+1
+2
+4
+5
+
+
+Angka 3 tidak ditampilkan karena putaran tersebut dilewati.
+
+Catatan: Pada while, pastikan variabel penghitung tetap mengalami perubahan meskipun menggunakan continue. Jika tidak, perulangan bisa berjalan terus-menerus.
+8. Perbedaan For dan While
+For	While
+Digunakan untuk perulangan berdasarkan urutan atau jumlah tertentu.	Digunakan selama kondisi bernilai benar.
+Sering menggunakan range().	Menggunakan kondisi seperti angka <= 5.
+Jumlah putaran biasanya sudah ditentukan.	Jumlah putaran bergantung pada kondisi.
+9. Perbedaan Break dan Continue
+Break	Continue
+Menghentikan seluruh perulangan.	Melewati satu putaran.
+Tidak melanjutkan putaran berikutnya.	Melanjutkan ke putaran berikutnya.
+10. Hal Penting yang Harus Diingat
+1. range() tidak memasukkan angka batas akhir.
+2. step menentukan pertambahan angka dalam range().
+3. Variabel i berubah pada setiap putaran for.
+4. while terus berjalan selama kondisinya benar.
+5. break menghentikan seluruh perulangan.
+6. continue melewati sisa perintah pada putaran saat ini.
+7. Posisi perintah sangat berpengaruh terhadap hasil output.
+8. Perulangan tanpa kondisi berhenti yang tepat dapat menyebabkan infinite loop.
