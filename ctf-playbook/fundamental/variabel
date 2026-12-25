@@ -1,0 +1,182 @@
+1. Pengertian Variabel
+Variabel adalah tempat untuk menyimpan data atau nilai di dalam program.
+
+Data yang disimpan dapat berupa teks, angka, maupun jenis data lainnya.
+
+Contoh:
+nama = "Ami"
+umur = 17
+
+
+Keterangan:
+- nama adalah nama variabel.
+- "Ami" adalah nilai yang disimpan.
+- umur adalah nama variabel.
+- 17 adalah nilai yang disimpan.
+2. Cara Membuat Variabel
+Untuk membuat variabel di Python, gunakan format:
+nama_variabel = nilai
+
+
+Contoh:
+nama = "Ami"
+sekolah = "SMK YPC"
+jurusan = "TKJ"
+
+
+Python akan menyimpan nilai tersebut ke dalam masing-masing variabel.
+3. Menampilkan Variabel
+Gunakan print() untuk menampilkan nilai variabel.
+
+Contoh:
+nama = "Ami"
+jurusan = "TKJ"
+
+print(nama)
+print(jurusan)
+
+
+Output:
+Ami
+TKJ
+
+
+4. Jenis Data dalam Variabel
+Python memiliki beberapa jenis data dasar.
+
+A. String (str)
+
+Digunakan untuk menyimpan teks.
+nama = "Ami"
+
+
+B. Integer (int)
+
+Digunakan untuk menyimpan bilangan bulat.
+umur = 17
+
+
+C. Float (float)
+
+Digunakan untuk menyimpan bilangan desimal.
+tinggi = 170.5
+
+
+D. Boolean (bool)
+
+Digunakan untuk menyimpan nilai benar atau salah.
+aktif = True
+lulus = False
+
+
+5. Mengecek Jenis Data dengan type()
+Gunakan type() untuk mengetahui jenis data yang tersimpan dalam variabel.
+
+Contoh:
+nama = "Ami"
+umur = 17
+tinggi = 170.5
+aktif = True
+
+print(type(nama))
+print(type(umur))
+print(type(tinggi))
+print(type(aktif))
+
+
+Output:
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+
+
+6. Mengubah Nilai Variabel
+Nilai variabel dapat diubah kapan saja selama program berjalan.
+
+Contoh:
+nama = "Ami"
+print(nama)
+
+nama = "Fikri"
+print(nama)
+
+
+Output:
+Ami
+Fikri
+
+
+Nilai nama berubah dari "Ami" menjadi "Fikri".
+7. Aturan Penamaan Variabel
+Python memiliki beberapa aturan dalam penamaan variabel:
+1. Tidak boleh diawali angka.
+2. Tidak boleh menggunakan spasi.
+3. Tidak boleh menggunakan kata kunci khusus Python seperti if, for, dan while.
+4. Boleh menggunakan huruf, angka, dan underscore (_).
+5. Huruf besar dan kecil dianggap berbeda.
+Contoh yang benar:
+nama = "Ami"
+nama_siswa = "Ami"
+umur17 = 17
+nilai_tkj = 90
+
+
+Contoh yang salah:
+17umur = 17
+nama siswa = "Ami"
+
+
+8. Variabel dengan Operasi Matematika
+Variabel dapat digunakan untuk melakukan operasi matematika.
+
+Contoh:
+angka1 = 10
+angka2 = 5
+
+hasil = angka1 + angka2
+
+print(hasil)
+
+
+Output:
+15
+
+
+Operator matematika:
+Operator	Fungsi
++	Penjumlahan
+-	Pengurangan
+*	Perkalian
+/	Pembagian
+//	Pembagian dibulatkan ke bawah
+%	Sisa pembagian
+**	Pangkat
+9. Multiple Assignment
+Python memungkinkan beberapa variabel diberikan nilai dalam satu baris.
+
+Contoh:
+nama, umur, jurusan = "Ami", 17, "TKJ"
+
+print(nama)
+print(umur)
+print(jurusan)
+
+
+Output:
+Ami
+17
+TKJ
+
+
+10. Hal Penting yang Harus Diingat
+1. Variabel digunakan untuk menyimpan data.
+2. Tanda = digunakan untuk memberikan nilai ke variabel.
+3. String menggunakan tanda kutip.
+4. Integer menyimpan bilangan bulat.
+5. Float menyimpan bilangan desimal.
+6. Boolean menyimpan True atau False.
+7. type() digunakan untuk mengecek jenis data.
+8. Nilai variabel dapat diubah selama program berjalan.
+9. Nama variabel tidak boleh diawali angka.
+10. Python membedakan huruf besar dan kecil.
