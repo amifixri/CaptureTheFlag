@@ -1,1 +1,6 @@
 1. https://medium.com/@volcanio27/flag-hunters-7d91a39dc278
+2. https://medium.com/@sunya22839/picker-i-ii-iii-c77180480482 
+- win
+- print(open('flag.txt', 'r').read())
+- 1, 2
+3. 
