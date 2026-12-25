@@ -1,0 +1,26 @@
+1. Apa itu input()?
+input() adalah fungsi Python untuk menerima masukan dari pengguna melalui terminal.
+
+Contoh:
+nama = input("Masukkan nama: ")
+print("Halo,", nama)
+Jika program dijalankan:
+Masukkan nama: Ami
+Halo, Ami
+Penjelasannya:
+1. input() menampilkan tulisan "Masukkan nama: ".
+2. Pengguna mengetik Ami.
+3. Jawaban disimpan ke variabel nama.
+4. print() menampilkan isi variabel tersebut.
+2. Perbedaan print() dan input()
+Fungsi	Kegunaan
+print()	Menampilkan informasi
+input()	Menerima masukan pengguna
+3. Hal penting: input() menghasilkan string
+Apa pun yang diketik pengguna, hasil input() secara default bertipe str (teks).
+
+Contoh:
+umur = input("Masukkan umur: ")
+print(type(umur))
+Walaupun pengguna mengetik 17, tipe datanya tetap str, bukan int.
+
