@@ -1,0 +1,135 @@
+1. Pengertian Print()
+print() adalah fungsi bawaan Python yang digunakan untuk menampilkan informasi ke layar atau terminal.
+
+Informasi yang ditampilkan bisa berupa teks, angka, variabel, maupun hasil operasi.
+2. Menampilkan Teks
+Untuk menampilkan teks, gunakan tanda kutip (" " atau ' ').
+
+Contoh:
+print("Halo Dunia")
+
+
+Output:
+Halo Dunia
+
+
+3. Menampilkan Angka
+Angka bisa langsung ditampilkan tanpa tanda kutip.
+
+Contoh:
+print(100)
+print(3.14)
+
+
+Output:
+100
+3.14
+
+
+4. Menampilkan Variabel
+print() dapat digunakan untuk menampilkan nilai yang tersimpan dalam variabel.
+
+Contoh:
+nama = "Ami"
+umur = 17
+
+print(nama)
+print(umur)
+
+
+Output:
+Ami
+17
+
+
+5. Menampilkan Beberapa Data
+Kita bisa menampilkan beberapa data sekaligus menggunakan tanda koma.
+
+Contoh:
+nama = "Ami"
+umur = 17
+
+print("Nama:", nama)
+print("Umur:", umur)
+
+
+Output:
+Nama: Ami
+Umur: 17
+
+
+6. Operasi Matematika dalam Print()
+print() juga bisa menampilkan hasil operasi matematika.
+
+Contoh:
+print(10 + 5)
+print(10 - 5)
+print(10 * 5)
+print(10 / 5)
+
+
+Output:
+15
+5
+50
+2.0
+
+
+Operator matematika Python:
+Operator	Fungsi
++	Penjumlahan
+-	Pengurangan
+*	Perkalian
+/	Pembagian
+//	Pembagian dibulatkan ke bawah
+%	Sisa hasil pembagian
+**	Pangkat
+7. Menggunakan End
+Secara default, print() akan membuat baris baru setelah menampilkan sesuatu.
+
+Parameter end dapat mengubah perilaku tersebut.
+
+Contoh:
+print("Halo", end=" ")
+print("Ami")
+
+
+Output:
+Halo Ami
+
+
+Tanpa end=" ", kedua teks akan berada pada baris berbeda.
+8. Menggunakan Separator (Sep)
+Parameter sep digunakan untuk menentukan pemisah antara beberapa data yang ditampilkan.
+
+Contoh:
+print("Ami", "Belajar", "Python", sep="-")
+
+
+Output:
+Ami-Belajar-Python
+
+
+9. Perbedaan Print dan Input
+print()	input()
+Menampilkan informasi.	Menerima masukan pengguna.
+Mengeluarkan output.	Mengambil input.
+Contoh:
+nama = input("Masukkan nama: ")
+print("Halo", nama)
+
+
+Jika pengguna memasukkan Ami, output-nya:
+Masukkan nama: Ami
+Halo Ami
+
+
+10. Hal Penting yang Harus Diingat
+1. print() digunakan untuk menampilkan informasi.
+2. Teks harus menggunakan tanda kutip.
+3. Angka tidak membutuhkan tanda kutip.
+4. Variabel dapat langsung ditampilkan menggunakan print().
+5. Koma dapat digunakan untuk menampilkan beberapa data.
+6. end digunakan untuk mengatur karakter setelah output.
+7. sep digunakan untuk mengatur pemisah antar-data.
+8. print() secara default membuat baris baru setelah output.
